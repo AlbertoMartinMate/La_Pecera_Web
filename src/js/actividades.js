@@ -1,5 +1,34 @@
 import galeriaData from '../data/galeria.json';
 
+// ── Hero crossfade ────────────────────────────────────────────────────────────
+const heroModules = import.meta.glob(
+  '/src/assets/images/actividades/actividades-hero*.{jpg,jpeg,png,JPG,JPEG,PNG}',
+  { eager: true }
+);
+const heroSrcs = Object.entries(heroModules)
+  .sort(([a], [b]) => a.localeCompare(b))
+  .map(([, mod]) => mod.default);
+
+const heroBg = document.querySelector('.acti-hero__bg');
+if (heroBg && heroSrcs.length > 0) {
+  heroSrcs.forEach((src, i) => {
+    const slide = document.createElement('div');
+    slide.className = 'acti-hero__bg-slide' + (i === 0 ? ' active' : '');
+    slide.style.backgroundImage = `url(${src})`;
+    heroBg.appendChild(slide);
+  });
+
+  if (heroSrcs.length > 1) {
+    let heroCurrent = 0;
+    const heroSlides = heroBg.querySelectorAll('.acti-hero__bg-slide');
+    setInterval(() => {
+      heroSlides[heroCurrent].classList.remove('active');
+      heroCurrent = (heroCurrent + 1) % heroSrcs.length;
+      heroSlides[heroCurrent].classList.add('active');
+    }, 5000);
+  }
+}
+
 // Rellena la tira de stories con las últimas fotos
 const storiesContainer = document.getElementById('acti-hero-stories');
 if (storiesContainer) {

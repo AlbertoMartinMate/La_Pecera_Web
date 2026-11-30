@@ -12,9 +12,20 @@
   &__bg {
     position: absolute;
     inset: 0;
-    background: url('/src/assets/images/actividades/actividades-hero.jpeg') center / cover no-repeat;
     background-color: $color-bg-3;
     z-index: 0;
+
+    &-slide {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: 0;
+      transition: opacity 1.2s ease-in-out;
+
+      &.active { opacity: 1; }
+    }
   }
 
   &__overlay {
