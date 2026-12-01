@@ -1,6 +1,36 @@
 {
   "meses": [
     {
+      "nombre": "Noviembre 2026",
+      "slug": "Noviembre-2026",
+      "fotos": [
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149426/WhatsApp_Image_2026-12-01_at_18.59.15_5_jdnoon.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149425/WhatsApp_Image_2026-12-01_at_18.59.15_x3fi7x.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149424/WhatsApp_Image_2026-12-01_at_18.59.15_2_mr6qlc.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149423/WhatsApp_Image_2026-12-01_at_18.59.15_4_ltwo9a.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149422/WhatsApp_Image_2026-12-01_at_18.59.15_3_utzsja.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149422/WhatsApp_Image_2026-12-01_at_18.59.15_1_qhycfe.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149421/WhatsApp_Image_2026-12-01_at_18.59.14_zauyxw.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149419/WhatsApp_Image_2026-12-01_at_18.59.14_6_mhfdnu.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149419/WhatsApp_Image_2026-12-01_at_18.59.14_5_ipsb4d.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149419/WhatsApp_Image_2026-12-01_at_18.59.11_zzw4qx.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149419/WhatsApp_Image_2026-12-01_at_18.59.14_4_caf7vj.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149418/WhatsApp_Image_2026-12-01_at_18.59.14_3_uebgmv.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149418/WhatsApp_Image_2026-12-01_at_18.59.14_2_neyupr.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149418/WhatsApp_Image_2026-12-01_at_18.59.14_1_fpaocf.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149416/WhatsApp_Image_2026-12-01_at_18.59.08_ng7gnq.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149415/WhatsApp_Image_2026-12-01_at_18.59.10_lmakxa.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149414/WhatsApp_Image_2026-12-01_at_18.59.10_3_mcgxro.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149414/WhatsApp_Image_2026-12-01_at_18.59.10_1_y5j9q0.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149414/WhatsApp_Image_2026-12-01_at_18.59.10_2_wickap.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149414/WhatsApp_Image_2026-12-01_at_18.59.09_cxzit0.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149414/WhatsApp_Image_2026-12-01_at_18.59.09_2_kncjnm.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149413/WhatsApp_Image_2026-12-01_at_18.59.09_1_vtkt2u.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149413/WhatsApp_Image_2026-12-01_at_18.59.08_1_xjagqm.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1796149413/WhatsApp_Image_2026-12-01_at_18.59.07_lsb6k1.jpg"
+      ]
+    },
+    {
       "nombre": "Octubre 2026",
       "slug": "Octubre-2026",
       "fotos": [
