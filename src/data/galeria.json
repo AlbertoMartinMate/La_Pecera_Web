@@ -1,6 +1,27 @@
 {
   "meses": [
     {
+      "nombre": "Diciembre 2026",
+      "slug": "Diciembre-2026",
+      "fotos": [
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897340/WhatsApp_Image_2027-01-02_at_14.16.50_vfqpr8.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897340/WhatsApp_Image_2027-01-02_at_14.16.50_2_txgqzd.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897340/WhatsApp_Image_2027-01-02_at_14.16.50_1_jl6sxj.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897338/WhatsApp_Image_2027-01-02_at_14.16.49_gqa2xe.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897338/WhatsApp_Image_2027-01-02_at_14.16.49_5_sivz7j.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897337/WhatsApp_Image_2027-01-02_at_14.16.49_4_dnwwjj.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897336/WhatsApp_Image_2027-01-02_at_14.16.49_3_bdc5xz.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897334/WhatsApp_Image_2027-01-02_at_14.16.49_2_eb5afu.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897334/WhatsApp_Image_2027-01-02_at_14.16.49_1_dcgs6e.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897333/WhatsApp_Image_2027-01-02_at_14.16.48_qlbdrb.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897333/WhatsApp_Image_2027-01-02_at_14.16.48_4_hosapc.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897333/WhatsApp_Image_2027-01-02_at_14.16.48_3_bmzbac.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897333/WhatsApp_Image_2027-01-02_at_14.16.48_2_egeznp.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897333/WhatsApp_Image_2027-01-02_at_14.16.48_1_qdjlvj.jpg",
+        "https://res.cloudinary.com/deymoyy1z/image/upload/q_auto,f_auto,w_1200/v1798897332/WhatsApp_Image_2027-01-02_at_14.16.47_qd0zku.jpg"
+      ]
+    },
+    {
       "nombre": "Noviembre 2026",
       "slug": "Noviembre-2026",
       "fotos": [
